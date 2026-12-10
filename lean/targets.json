@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-180354-1C2C-Spectral-projection-criterion-for-the-universal-weight-gap",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $H$ be a real symmetric $n\\times n$ matrix ($n\\ge1$) and $u$ a unit vector. For an orthonormal eigenbasis $v_j$ the weight of $v_j$ is $\\langle v_j,u\\rangle^2$. The universal weight gap means: for every orthonormal eigenbasis and every index of a maximal eigenvalue, some other index has strictly larger weight. Let $E_0$ be the top eigenspace and $E_1,\\dots,E_r$ the eigenspaces of the distinct smaller eigenvalues; put $q_j=\\|P_{E_j}u\\|^2$ ($P$ the orthogonal projection) and $m_j=\\dim E_j$. Then the universal weight gap holds iff $q_0<\\max_{1\\le j\\le r}q_j/m_j$, the maximum over an empty family being $0$.",
+          "title": "Spectral-projection criterion for the universal weight gap",
+          "value": "The gap definition quantifies over all eigenbases, which matters when eigenvalues repeat; this criterion makes that quantifier explicit and checkable.\n\nInside a repeated eigenspace one can choose an orthonormal basis in which the projection of $u$ has components of equal magnitude, so weights within an eigenspace can be spread evenly. The spectral theorem then reduces the universal statement to comparing $q_0$ with the best $q_j/m_j$."
+        },
+        "zh": {
+          "statement": "设 $H$ 为实对称 $n\\times n$ 矩阵($n\\ge1$),$u$ 为单位向量。对标准正交特征基 $v_j$,$v_j$ 的权重为 $\\langle v_j,u\\rangle^2$。普遍权重间隙指:对每个标准正交特征基及最大特征值的每个指标,存在另一指标使权重严格更大。令 $E_0$ 为最大特征空间,$E_1,\\dots,E_r$ 为其余互异较小特征值的特征空间;记 $q_j=\\|P_{E_j}u\\|^2$($P$ 为正交投影),$m_j=\\dim E_j$。则普遍权重间隙成立当且仅当 $q_0<\\max_{1\\le j\\le r}q_j/m_j$,空族的最大值取 $0$。",
+          "title": "普遍权重间隙的谱投影判据",
+          "value": "间隙的定义对所有特征基取量词,当特征值重复时尤为重要;本判据使这一量词显式且可检验。\n\n在重特征空间内可选取标准正交基,使 $u$ 的投影各分量大小相等,从而同一特征空间内的权重可均匀分配。再由谱定理把普遍性陈述化为比较 $q_0$ 与最优的 $q_j/m_j$。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 11045..11160 sha256 f7e26240dcbfbd5da015f66a7cf09b892628884624bd2534ce2649387883b526; quote_2: bytes 11204..11548 sha256 b1cfcf67255b9b4be557a7c5ac6413991a6977e1923696d6b08ed6b56eb76f16",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23927427\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23927428\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 14624, \"sha256\": \"85119aab85cb1109001de5f66ba19df8306867142b3a3e6bbecb1c7baa1b2385\", \"url\": \"/api/v1/collected-papers/stepanov-herrmann-guhr-2021-correlation-top-eigenvector-weight/files/source?version=2\"}, \"work\": \"stepanov-herrmann-guhr-2021-correlation-top-eigenvector-weight\"}",
+        "revision": "1e2b5eef14399b3ddab92bf1686dd6d8f612ecdb",
+        "sha256": "f5474ac5e81379a12eedf2013a44de79585de93a3f46f7f5d24dcd2849d65010"
+      },
+      "state": "preparing",
+      "target_digest": "5d4ba1eb4f0f82e8d92af4c194f1b12986f12838df579c91df9af878ea2eed01"
+    }
+  }
 }
